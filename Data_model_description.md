@@ -11,3 +11,6 @@
 | CIL_CCDB.CIL.Status.Last_modified| long | It is an optional field. It contains the most recent modification timestamp without time zone |
 | CIL_CCDB.CIL.Status.Owner| String | It is an optional field. It is used internally for identifying who the data owner is |
 | CIL_CCDB.CIL.Status.Rsync_date| long | It is an optional field. It is used internally for keeping tracking the Rysnc timestamp |
+| CIL_CCDB.CIL.Citation.Title| String| It contains the citation information for the people who want to cite the CIL |
+| CIL_CCDB.CIL.Citation.ARK| String| Archival Resource Key |
+| CIL_CCDB.CIL.Citation.DOI| String| Digital Object Identifier |
