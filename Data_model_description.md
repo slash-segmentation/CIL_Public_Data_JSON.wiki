@@ -20,3 +20,5 @@
 | CIL_CCDB.CIL.Image_files.Size| long| It contains the data size in number of bytes|
 | CIL_CCDB.CIL.Alternative_image_files.File_path|String| Alternative_image_files.File_path overwrites Image_files.File_path when the file path does not meet the CIL file convention|
 | CIL_CCDB.CIL.Alternative_image_files.File_type|String| Alternative_image_files.File_type overwrites Image_files.File_type when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.Mime_type|String| Alternative_image_files.Mime_type overwrites Image_files.Mime_type when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.Size|long| Alternative_image_files.Size overwrites Image_files.Size when the file path does not meet the CIL file convention|
