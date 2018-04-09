@@ -14,3 +14,4 @@
 | CIL_CCDB.CIL.Citation.Title| String| It contains the citation information for the people who want to cite the CIL |
 | CIL_CCDB.CIL.Citation.ARK| String| Archival Resource Key |
 | CIL_CCDB.CIL.Citation.DOI| String| Digital Object Identifier |
+| CIL_CCDB.CIL.Image_files.File_path| String | It contains the CIL conventional file path such as $ID.tif, $ID.jpg, and $ID.zip |
