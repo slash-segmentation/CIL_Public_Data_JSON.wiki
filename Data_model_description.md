@@ -18,4 +18,5 @@
 | CIL_CCDB.CIL.Image_files.File_type| String | It contains the CIL conventional file type such as OME_tif, Jpeg, or Zip |
 | CIL_CCDB.CIL.Image_files.Mime_type| String | It contains the mime type for the file such as image/tif, image/jpeg, and application/zip |
 | CIL_CCDB.CIL.Image_files.Size| long| It contains the data size in number of bytes|
-| CIL_CCDB.CIL.Image_files.Alternative_image_files.File_path|String| Alternative_image_files.File_path overwrites Image_files.File_path when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Image_files
+.Alternative_image_files.File_path|String| Alternative_image_files.File_path overwrites Image_files.File_path when the file path does not meet the CIL file convention|
