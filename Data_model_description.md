@@ -5,4 +5,7 @@
 | CIL_CCDB.CIL.Data_types.Video| boolean  | It is set to true if it is a video or animation dataset. Otherwise, it's set to false |
 | CIL_CCDB.CIL.Data_types.Z_stack| boolean  | It is set to true if it is a Z stack image meaning that it contains 2D images along the z axis. Otherwise, it's set to false |
 | CIL_CCDB.CIL.Data_types.Still_image  | boolean  | It is set to true if it is a 2D image. Otherwise, it's set to false |
-| CIL_CCDB.CIL.Status.Archived_data| long | It is an optional field. It tell us the archival timestamp without time zone. |
+| CIL_CCDB.CIL.Status.Archived_data| long | It is an optional field. It contains the archival timestamp without time zone. |
+| CIL_CCDB.CIL.Status.Deleted| boolean| It is set to true if this dataset is logically deleted |
+| CIL_CCDB.CIL.Status.Is_public| boolean| It is set to true if this dataset is a public dataset |
+| CIL_CCDB.CIL.Status.Last_modified| long | It is an optional field. It contains the most recent modification timestamp without time zone |
