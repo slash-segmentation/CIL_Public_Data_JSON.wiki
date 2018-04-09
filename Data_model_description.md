@@ -22,3 +22,4 @@
 | CIL_CCDB.CIL.Alternative_image_files.File_type|String| Alternative_image_files.File_type overwrites Image_files.File_type when the file path does not meet the CIL file convention|
 | CIL_CCDB.CIL.Alternative_image_files.Mime_type|String| Alternative_image_files.Mime_type overwrites Image_files.Mime_type when the file path does not meet the CIL file convention|
 | CIL_CCDB.CIL.Alternative_image_files.Size|long| Alternative_image_files.Size overwrites Image_files.Size when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.URL_postfix|long| URL_postfix is used to compose the downloadable with the prefix, https://cildata.crbs.ucsd.edu|
