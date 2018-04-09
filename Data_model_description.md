@@ -15,3 +15,4 @@
 | CIL_CCDB.CIL.Citation.ARK| String| Archival Resource Key |
 | CIL_CCDB.CIL.Citation.DOI| String| Digital Object Identifier |
 | CIL_CCDB.CIL.Image_files.File_path| String | It contains the CIL conventional file path such as $ID.tif, $ID.jpg, and $ID.zip |
+| CIL_CCDB.CIL.Image_files.File_type| String | It contains the CIL conventional file type such as OME_tif, Jpeg, and Zip |
