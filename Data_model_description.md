@@ -10,3 +10,4 @@
 | CIL_CCDB.CIL.Status.Is_public| boolean| It is set to true if this dataset is a public dataset |
 | CIL_CCDB.CIL.Status.Last_modified| long | It is an optional field. It contains the most recent modification timestamp without time zone |
 | CIL_CCDB.CIL.Status.Owner| String | It is an optional field. It is used internally for identifying who the data owner is |
+| CIL_CCDB.CIL.Status.Rsync_date| long | It is an optional field. It is used internally for keeping tracking the Rysnc timestamp |
