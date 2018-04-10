@@ -63,5 +63,7 @@
 | CIL_CCDB.CIL.CORE.IMAGINGMODE.onto_id|String| It is an optional field. It contains the ontology ID in the image mode domain.|
 | CIL_CCDB.CIL.CORE.IMAGINGMODE.onto_name|String| It is an optional field. It contains the scientific name in the image mode domain.|
 |CIL_CCDB.CIL.CORE.IMAGINGMODE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the image mode in this dataset.|
-
+| CIL_CCDB.CIL.CORE.ITEMTYPE.onto_id|String| It is an optional field. It contains the ontology ID in the image type domain.|
+| CIL_CCDB.CIL.CORE.ITEMTYPE.onto_name|String| It is an optional field. It contains the scientific name in the image type domain.|
+|CIL_CCDB.CIL.CORE.ITEMTYPE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the image type in this dataset.|
 
