@@ -42,5 +42,6 @@
 | CIL_CCDB.CIL.CORE.CELLULARCOMPONENT.onto_name|String| It is an optional field. It contains the scientific name in the cell component domain.|
 |CIL_CCDB.CIL.CORE.CELLULARCOMPONENT.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the cell component in this dataset.|
 |CIL_CCDB.CIL.CORE.CHEMICAL_COMPOUNDS|String| It is an optional field. It contains the information about the chemical compounds.|
-
-
+|CIL_CCDB.CIL.CORE.DIMENSION.Space.Image_size|long| It is an optional field. It contains the image size.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Space.Pixel_size.value|String| It is an optional field. It contains the pixel value.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Space.axis|String| It is an optional field. It contains the axis such as X, Y, or Z.|
