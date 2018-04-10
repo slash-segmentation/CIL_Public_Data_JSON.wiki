@@ -24,4 +24,4 @@
 | CIL_CCDB.CIL.Alternative_image_files.Size|long| It is an optional field. Alternative_image_files.Size overwrites Image_files.Size when the file path does not meet the CIL file convention|
 | CIL_CCDB.CIL.Alternative_image_files.URL_postfix|String| It is an optional field. URL_postfix is used to compose the downloadable with the prefix, https://cildata.crbs.ucsd.edu|
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.Contributors|String| It is an optional field. The author of the dataset|
-| CIL_CCDB.CIL.CORE.ATTRIBUTION.DATE|String| MM/YYYY|
+| CIL_CCDB.CIL.CORE.ATTRIBUTION.DATE|String| It is an optional field. It is in the format, "MM/YYYY"|
