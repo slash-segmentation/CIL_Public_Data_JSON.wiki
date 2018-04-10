@@ -66,4 +66,7 @@
 | CIL_CCDB.CIL.CORE.ITEMTYPE.onto_id|String| It is an optional field. It contains the ontology ID in the image type domain.|
 | CIL_CCDB.CIL.CORE.ITEMTYPE.onto_name|String| It is an optional field. It contains the scientific name in the image type domain.|
 |CIL_CCDB.CIL.CORE.ITEMTYPE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the image type in this dataset.|
+| CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.onto_id|String| It is an optional field. It contains the ontology ID in the molecular function domain.|
+| CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.onto_name|String| It is an optional field. It contains the scientific name in the molecular function domain.|
+|CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the molecular function in this dataset.|
 
