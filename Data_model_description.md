@@ -104,5 +104,8 @@
 | CIL_CCDB.CIL.CORE.TELEOST_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the teleost anatomy domain.|
 |CIL_CCDB.CIL.CORE.TELEOST_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the teleost anatomy in this dataset.|
 |CIL_CCDB.CIL.CORE.TERMSANDCONDITIONS.free_text|String| It contains the terms and conditions about this dataset.|
+| CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.onto_id|String| It is an optional field. It contains the ontology ID in the visualization method domain.|
+| CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.onto_name|String| It is an optional field. It contains the scientific name in the visualization method domain.|
+|CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the visualization method in this dataset.|
 
 
