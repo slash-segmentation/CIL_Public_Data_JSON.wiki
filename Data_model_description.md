@@ -35,3 +35,7 @@
 | CIL_CCDB.CIL.CORE.CELLLINE.onto_id|String| It is an optional field. It contains the ontology ID in the cell line domain.|
 | CIL_CCDB.CIL.CORE.CELLLINE.onto_name|String| It is an optional field. It contains the scientific name in the cell line domain.|
 |CIL_CCDB.CIL.CORE.CELLLINE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the cell line in this dataset.|
+<!-- Cell Type -->
+| CIL_CCDB.CIL.CORE.CELLTYPE.onto_id|String| It is an optional field. It contains the ontology ID in the cell type domain.|
+| CIL_CCDB.CIL.CORE.CELLTYPE.onto_name|String| It is an optional field. It contains the scientific name in the cell type domain.|
+|CIL_CCDB.CIL.CORE.CELLTYPE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the cell type in this dataset.|
