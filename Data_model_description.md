@@ -72,3 +72,7 @@
 | CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the mouse gross anatomy domain.|
 | CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the mouse gross anatomy domain.|
 |CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the mouse gross anatomy in this dataset.|
+| CIL_CCDB.CIL.CORE.NCBIORGANISMALCLASSIFICATION.onto_id|String| It is an optional field. It contains the ontology ID in the NCBI organism classification domain.|
+| CIL_CCDB.CIL.CORE.NCBIORGANISMALCLASSIFICATION.onto_name|String| It is an optional field. It contains the scientific name in the NCBI organism classification domain.|
+|CIL_CCDB.CIL.CORE.NCBIORGANISMALCLASSIFICATION.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the NCBI organism classification in this dataset.|
+
