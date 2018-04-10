@@ -18,9 +18,10 @@
 | CIL_CCDB.CIL.Image_files.File_type| String | It contains the CIL conventional file type such as OME_tif, Jpeg, or Zip |
 | CIL_CCDB.CIL.Image_files.Mime_type| String | It contains the mime type for the file such as image/tif, image/jpeg, and application/zip |
 | CIL_CCDB.CIL.Image_files.Size| long| It contains the data size in number of bytes|
-| CIL_CCDB.CIL.Alternative_image_files.File_path|String| Alternative_image_files.File_path overwrites Image_files.File_path when the file path does not meet the CIL file convention|
-| CIL_CCDB.CIL.Alternative_image_files.File_type|String| Alternative_image_files.File_type overwrites Image_files.File_type when the file path does not meet the CIL file convention|
-| CIL_CCDB.CIL.Alternative_image_files.Mime_type|String| Alternative_image_files.Mime_type overwrites Image_files.Mime_type when the file path does not meet the CIL file convention|
-| CIL_CCDB.CIL.Alternative_image_files.Size|long| Alternative_image_files.Size overwrites Image_files.Size when the file path does not meet the CIL file convention|
-| CIL_CCDB.CIL.Alternative_image_files.URL_postfix|String| URL_postfix is used to compose the downloadable with the prefix, https://cildata.crbs.ucsd.edu|
-| CIL_CCDB.CIL.CORE.ATTRIBUTION.Contributors|String| The author of the dataset|
+| CIL_CCDB.CIL.Alternative_image_files.File_path|String| It is an optional field. Alternative_image_files.File_path overwrites Image_files.File_path when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.File_type|String| It is an optional field. Alternative_image_files.File_type overwrites Image_files.File_type when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.Mime_type|String| It is an optional field. Alternative_image_files.Mime_type overwrites Image_files.Mime_type when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.Size|long| It is an optional field. Alternative_image_files.Size overwrites Image_files.Size when the file path does not meet the CIL file convention|
+| CIL_CCDB.CIL.Alternative_image_files.URL_postfix|String| It is an optional field. URL_postfix is used to compose the downloadable with the prefix, https://cildata.crbs.ucsd.edu|
+| CIL_CCDB.CIL.CORE.ATTRIBUTION.Contributors|String| It is an optional field. The author of the dataset|
+| CIL_CCDB.CIL.CORE.ATTRIBUTION.DATE|String| MM/YYYY|
