@@ -29,3 +29,7 @@
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.PUBLISHED|String| It is an optional field. It contains the publication information.|
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.PUBMED|String| It is an optional field. It contains the PUBMED ID.|
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.URLs|String| It is an optional field. It contains the external hyperlink.|
+| CIL_CCDB.CIL.CORE.BIOLOGICALPROCESS.onto_id|String| It is an optional field. It contains the ontology ID in the biological process domain.|
+| CIL_CCDB.CIL.CORE.BIOLOGICALPROCESS.onto_name|String| It is an optional field. It contains the scientific name in the biological process domain.|
+|CIL_CCDB.CIL.CORE.BIOLOGICALPROCESS.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the biological process in this dataset.|
+
