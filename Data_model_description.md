@@ -96,5 +96,9 @@
 | CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.onto_id|String| It is an optional field. It contains the ontology ID in the source contrast domain.|
 | CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.onto_name|String| It is an optional field. It contains the scientific name in the source contrast domain.|
 |CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the source contrast in this dataset.|
+| CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.onto_id|String| It is an optional field. It contains the ontology ID in the species taxonomy domain.|
+| CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.onto_name|String| It is an optional field. It contains the scientific name in the species taxonomy domain.|
+|CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the species taxonomy in this dataset.|
+
 
 
