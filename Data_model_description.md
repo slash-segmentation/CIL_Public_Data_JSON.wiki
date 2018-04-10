@@ -107,5 +107,8 @@
 | CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.onto_id|String| It is an optional field. It contains the ontology ID in the visualization method domain.|
 | CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.onto_name|String| It is an optional field. It contains the scientific name in the visualization method domain.|
 |CIL_CCDB.CIL.CORE.VISUALIZATIONMETHODS.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the visualization method in this dataset.|
+| CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the xenopus anatomy domain.|
+| CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the xenopus anatomy domain.|
+|CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the xenopus anatomy in this dataset.|
 
 
