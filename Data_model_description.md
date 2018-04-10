@@ -110,5 +110,8 @@
 | CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the xenopus anatomy domain.|
 | CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the xenopus anatomy domain.|
 |CIL_CCDB.CIL.CORE.XENOPUS_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the xenopus anatomy in this dataset.|
+| CIL_CCDB.CIL.CORE.ZEBRAFISH_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the zebrafish anatomy domain.|
+| CIL_CCDB.CIL.CORE.ZEBRAFISH_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the zebrafish anatomy domain.|
+|CIL_CCDB.CIL.CORE.ZEBRAFISH_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the zebrafish anatomy in this dataset.|
 
 
