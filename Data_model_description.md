@@ -87,4 +87,10 @@
 | CIL_CCDB.CIL.CORE.PREPARATION.onto_id|String| It is an optional field. It contains the ontology ID in the subject preparation domain.|
 | CIL_CCDB.CIL.CORE.PREPARATION.onto_name|String| It is an optional field. It contains the scientific name in the subject preparation domain.|
 |CIL_CCDB.CIL.CORE.PREPARATION.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the subject preparation in this dataset.|
+| CIL_CCDB.CIL.CORE.PROCESSINGHISTORY.onto_id|String| It is an optional field. It contains the ontology ID in the processing history domain.|
+| CIL_CCDB.CIL.CORE.PROCESSINGHISTORY.onto_name|String| It is an optional field. It contains the scientific name in the processing history domain.|
+|CIL_CCDB.CIL.CORE.PROCESSINGHISTORY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the processing history in this dataset.|
+| CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.onto_id|String| It is an optional field. It contains the ontology ID in the intact cell relation domain.|
+| CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.onto_name|String| It is an optional field. It contains the scientific name in the intact cell relation domain.|
+|CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the intact cell relation in this dataset.|
 
