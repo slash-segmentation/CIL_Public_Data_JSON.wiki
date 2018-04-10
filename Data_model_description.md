@@ -43,5 +43,9 @@
 |CIL_CCDB.CIL.CORE.CELLULARCOMPONENT.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the cell component in this dataset.|
 |CIL_CCDB.CIL.CORE.CHEMICAL_COMPOUNDS|String| It is an optional field. It contains the information about the chemical compounds.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Space.Image_size|long| It is an optional field. It contains the image size.|
-|CIL_CCDB.CIL.CORE.DIMENSION.Space.Pixel_size.value|String| It is an optional field. It contains the pixel value.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Space.Pixel_size.value|long| It is an optional field. It contains the pixel value.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Space.Pixel_size.unit|String| It is an optional field. It contains the pixel unit.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Space.axis|String| It is an optional field. It contains the axis such as X, Y, or Z.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Time.value|long| It is an optional field. It contains the scan duration value.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Time.unit|String| It is an optional field. It contains the scan duration unit.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Time.frame|String| It is an optional field. It contains number of frame in String.|
