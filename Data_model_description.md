@@ -78,4 +78,7 @@
 | CIL_CCDB.CIL.CORE.PARAMETERIMAGED.onto_id|String| It is an optional field. It contains the ontology ID in the image parameter domain.|
 | CIL_CCDB.CIL.CORE.PARAMETERIMAGED.onto_name|String| It is an optional field. It contains the scientific name in the image parameter domain.|
 |CIL_CCDB.CIL.CORE.PARAMETERIMAGED.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the image parameter in this dataset.|
+| CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.onto_id|String| It is an optional field. It contains the ontology ID in the pathological process domain.|
+| CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.onto_name|String| It is an optional field. It contains the scientific name in the pathological process domain.|
+|CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the pathological process in this dataset.|
 
