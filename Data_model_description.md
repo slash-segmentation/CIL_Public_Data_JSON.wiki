@@ -93,4 +93,8 @@
 | CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.onto_id|String| It is an optional field. It contains the ontology ID in the intact cell relation domain.|
 | CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.onto_name|String| It is an optional field. It contains the scientific name in the intact cell relation domain.|
 |CIL_CCDB.CIL.CORE.RELATIONTOINTACTCELL.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the intact cell relation in this dataset.|
+| CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.onto_id|String| It is an optional field. It contains the ontology ID in the source contrast domain.|
+| CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.onto_name|String| It is an optional field. It contains the scientific name in the source contrast domain.|
+|CIL_CCDB.CIL.CORE.SOURCEOFCONTRAST.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the source contrast in this dataset.|
+
 
