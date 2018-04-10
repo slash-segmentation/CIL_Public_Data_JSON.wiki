@@ -69,6 +69,6 @@
 | CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.onto_id|String| It is an optional field. It contains the ontology ID in the molecular function domain.|
 | CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.onto_name|String| It is an optional field. It contains the scientific name in the molecular function domain.|
 |CIL_CCDB.CIL.CORE.MOLECULARFUNCTION.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the molecular function in this dataset.|
-| CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the mouse gross domain.|
-| CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the mouse gross domain.|
-|CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the mouse gross in this dataset.|
+| CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the mouse gross anatomy domain.|
+| CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the mouse gross anatomy domain.|
+|CIL_CCDB.CIL.CORE.MOUSE_GROSS_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the mouse gross anatomy in this dataset.|
