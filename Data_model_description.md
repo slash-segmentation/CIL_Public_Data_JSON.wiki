@@ -49,3 +49,6 @@
 |CIL_CCDB.CIL.CORE.DIMENSION.Time.value|long| It is an optional field. It contains the scan duration value.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Time.unit|String| It is an optional field. It contains the scan duration unit.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Time.frame|String| It is an optional field. It contains number of frame in String.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.value|long| It is an optional field. It contains the wavelength value.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.unit|String| It is an optional field. It contains the wavelength unit.|
+|CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.note|String| It is an optional field. It contains the note about the wavelength.|
