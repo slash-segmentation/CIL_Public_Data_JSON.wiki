@@ -84,4 +84,7 @@
 | CIL_CCDB.CIL.CORE.PLANT_GROWTH.onto_id|String| It is an optional field. It contains the ontology ID in the plant growth domain.|
 | CIL_CCDB.CIL.CORE.PLANT_GROWTH.onto_name|String| It is an optional field. It contains the scientific name in the plant growth domain.|
 |CIL_CCDB.CIL.CORE.PLANT_GROWTH.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the plant growth in this dataset.|
+| CIL_CCDB.CIL.CORE.PREPARATION.onto_id|String| It is an optional field. It contains the ontology ID in the subject preparation domain.|
+| CIL_CCDB.CIL.CORE.PREPARATION.onto_name|String| It is an optional field. It contains the scientific name in the subject preparation domain.|
+|CIL_CCDB.CIL.CORE.PREPARATION.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the subject preparation in this dataset.|
 
