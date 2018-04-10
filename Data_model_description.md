@@ -52,3 +52,4 @@
 |CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.value|long| It is an optional field. It contains the wavelength value.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.unit|String| It is an optional field. It contains the wavelength unit.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.note|String| It is an optional field. It contains the note about the wavelength.|
+|CIL_CCDB.CIL.CORE.GROUP_ID|String| It is an optional field. The ID is used for grouping a collection of images.|
