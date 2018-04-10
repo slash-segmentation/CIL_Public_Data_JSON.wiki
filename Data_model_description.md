@@ -53,3 +53,6 @@
 |CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.unit|String| It is an optional field. It contains the wavelength unit.|
 |CIL_CCDB.CIL.CORE.DIMENSION.Wavelength.note|String| It is an optional field. It contains the note about the wavelength.|
 |CIL_CCDB.CIL.CORE.GROUP_ID|String| It is an optional field. The ID is used for grouping a collection of images.|
+| CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the human development anatomy domain.|
+| CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the human development anatomy domain.|
+|CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the human development anatomy in this dataset.|
