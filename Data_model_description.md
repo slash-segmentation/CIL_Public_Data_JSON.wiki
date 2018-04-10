@@ -81,4 +81,7 @@
 | CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.onto_id|String| It is an optional field. It contains the ontology ID in the pathological process domain.|
 | CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.onto_name|String| It is an optional field. It contains the scientific name in the pathological process domain.|
 |CIL_CCDB.CIL.CORE.PATHOLOGICALPROCESS.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the pathological process in this dataset.|
+| CIL_CCDB.CIL.CORE.PLANT_GROWTH.onto_id|String| It is an optional field. It contains the ontology ID in the plant growth domain.|
+| CIL_CCDB.CIL.CORE.PLANT_GROWTH.onto_name|String| It is an optional field. It contains the scientific name in the plant growth domain.|
+|CIL_CCDB.CIL.CORE.PLANT_GROWTH.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the plant growth in this dataset.|
 
