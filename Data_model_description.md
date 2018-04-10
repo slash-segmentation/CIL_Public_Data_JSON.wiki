@@ -26,3 +26,5 @@
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.Contributors|String| It is an optional field. The author of the dataset|
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.DATE|String| It is an optional field. "MM/YYYY" is the format|
 | CIL_CCDB.CIL.CORE.ATTRIBUTION.OTHER|String| It is an optional field. It contains the additional information about the attribution|
+| CIL_CCDB.CIL.CORE.ATTRIBUTION.PUBLISHED|String| It is an optional field. It contains the publication information.|
+| CIL_CCDB.CIL.CORE.ATTRIBUTION.PUBMED|String| It is an optional field. It contains the PUBMED ID.|
