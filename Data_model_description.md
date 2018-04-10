@@ -56,3 +56,6 @@
 | CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the human development anatomy domain.|
 | CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the human development anatomy domain.|
 |CIL_CCDB.CIL.CORE.HUMAN_DEV_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the human development anatomy in this dataset.|
+| CIL_CCDB.CIL.CORE.HUMAN_DISEASE.onto_id|String| It is an optional field. It contains the ontology ID in the human disease domain.|
+| CIL_CCDB.CIL.CORE.HUMAN_DISEASE.onto_name|String| It is an optional field. It contains the scientific name in the human disease domain.|
+|CIL_CCDB.CIL.CORE.HUMAN_DISEASE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the human disease in this dataset.|
