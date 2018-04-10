@@ -60,5 +60,8 @@
 | CIL_CCDB.CIL.CORE.HUMAN_DISEASE.onto_name|String| It is an optional field. It contains the scientific name in the human disease domain.|
 |CIL_CCDB.CIL.CORE.HUMAN_DISEASE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the human disease in this dataset.|
 |CIL_CCDB.CIL.CORE.IMAGEDESCRIPTION|String| It contains the image description about this dataset.|
+| CIL_CCDB.CIL.CORE.IMAGINGMODE.onto_id|String| It is an optional field. It contains the ontology ID in the image mode domain.|
+| CIL_CCDB.CIL.CORE.IMAGINGMODE.onto_name|String| It is an optional field. It contains the scientific name in the image mode domain.|
+|CIL_CCDB.CIL.CORE.IMAGINGMODE.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the image mode in this dataset.|
 
 
