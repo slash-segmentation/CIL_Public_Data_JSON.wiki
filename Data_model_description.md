@@ -99,6 +99,9 @@
 | CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.onto_id|String| It is an optional field. It contains the ontology ID in the species taxonomy domain.|
 | CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.onto_name|String| It is an optional field. It contains the scientific name in the species taxonomy domain.|
 |CIL_CCDB.CIL.CORE.SPECIESTAXASPECIFIC.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the species taxonomy in this dataset.|
-
+|CIL_CCDB.CIL.CORE.TECHNICALDETAILS.free_text|String| It is an optional field. It contains the technical details about the dataset.|
+| CIL_CCDB.CIL.CORE.TELEOST_ANATOMY.onto_id|String| It is an optional field. It contains the ontology ID in the teleost anatomy domain.|
+| CIL_CCDB.CIL.CORE.TELEOST_ANATOMY.onto_name|String| It is an optional field. It contains the scientific name in the teleost anatomy domain.|
+|CIL_CCDB.CIL.CORE.TELEOST_ANATOMY.free_text|String| It is an optional field. If no ontology ID is used, this field provides the free text about the teleost anatomy in this dataset.|
 
 
